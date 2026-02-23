@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1",
+    "title": "Latte",
+    "description": "Sınav haftasının resmi içeceği. Köpük + kafein = güç.",
+    "price": 55,
+    "category": "İçecek",
+    "image": "assets/images/products/latte.png"
+  },
+  {
+    "id": "2",
+    "title": "Tavuk Sandviç",
+    "description": "Hızlı, doyurucu. Öğle arası boss fight için birebir.",
+    "price": 70,
+    "category": "Yemek",
+    "image": "assets/images/products/tavuk.png"
+  },
+  {
+    "id": "3",
+    "title": "Defter",
+    "description": "Yeni dönem motivasyonu. İlk sayfa hep temiz kalır (yalan).",
+    "price": 35,
+    "category": "Kırtasiye",
+    "image": "assets/images/products/defter.png"
+  },
+  {
+    "id": "4",
+    "title": "Bluetooth Kulaklık",
+    "description": "Kütüphane modu aktif. Dış dünya: mute.",
+    "price": 250,
+    "category": "Teknoloji",
+    "image": "assets/images/products/kulaklik.png"
+  }
+]
